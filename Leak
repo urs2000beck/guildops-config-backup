@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">GuildOps dashboard sneak peek</title>
+  <desc id="desc">A dark product dashboard teaser with bot health, activity and configuration panels.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090d18"/><stop offset="1" stop-color="#121b35"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="1030" cy="155" r="230" fill="#6d4aff" opacity=".16" filter="url(#glow)"/>
+  <circle cx="130" cy="1040" r="260" fill="#22d3ee" opacity=".10" filter="url(#glow)"/>
+  <text x="96" y="120" fill="#a7b2d4" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="6">GUILDOPS</text>
+  <text x="96" y="187" fill="#f8fafc" font-family="Arial, sans-serif" font-size="54" font-weight="700">A small leak from GuildOps</text>
+  <text x="96" y="232" fill="#94a3b8" font-family="Arial, sans-serif" font-size="24">Self-hosted operations for Discord bot maintainers.</text>
+  <rect x="76" y="290" width="1048" height="700" rx="28" fill="#0e162b" stroke="#263656" stroke-width="2"/>
+  <rect x="76" y="290" width="1048" height="76" rx="28" fill="#121d36"/>
+  <circle cx="119" cy="328" r="10" fill="#fb7185"/><circle cx="151" cy="328" r="10" fill="#fbbf24"/><circle cx="183" cy="328" r="10" fill="#34d399"/>
+  <text x="234" y="337" fill="#94a3b8" font-family="Arial, sans-serif" font-size="20">overview / nebula-bot</text>
+  <rect x="108" y="405" width="294" height="194" rx="18" fill="#131f3b"/>
+  <text x="136" y="450" fill="#a7b2d4" font-family="Arial, sans-serif" font-size="19">BOT HEALTH</text>
+  <circle cx="147" cy="501" r="10" fill="#34d399"/><text x="169" y="510" fill="#f8fafc" font-family="Arial, sans-serif" font-size="31" font-weight="700">Online</text>
+  <text x="136" y="558" fill="#7dd3fc" font-family="Arial, sans-serif" font-size="20">99.98% uptime</text>
+  <rect x="430" y="405" width="654" height="194" rx="18" fill="#131f3b"/>
+  <text x="460" y="450" fill="#a7b2d4" font-family="Arial, sans-serif" font-size="19">EVENT ACTIVITY · LAST 24 HOURS</text>
+  <path d="M460 552 C500 525 518 564 551 535 S602 482 639 520 S695 541 728 490 S785 500 822 467 S878 517 918 480 S979 507 1055 437" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M460 566 H1055" stroke="#2a3858" stroke-width="2" stroke-dasharray="7 10"/>
+  <rect x="108" y="628" width="436" height="316" rx="18" fill="#131f3b"/>
+  <text x="136" y="673" fill="#a7b2d4" font-family="Arial, sans-serif" font-size="19">RECENT OPERATIONS</text>
+  <text x="136" y="731" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="20">✓ Configuration synced</text>
+  <text x="136" y="783" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="20">✓ Backup completed</text>
+  <text x="136" y="835" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="20">✓ Command rollout ready</text>
+  <rect x="574" y="628" width="510" height="316" rx="18" fill="#131f3b"/>
+  <text x="604" y="673" fill="#a7b2d4" font-family="Arial, sans-serif" font-size="19">CONFIGURATION</text>
+  <rect x="604" y="709" width="450" height="52" rx="12" fill="#0b1328"/><text x="624" y="743" fill="#c4b5fd" font-family="monospace" font-size="18">commands.enabled  true</text>
+  <rect x="604" y="777" width="450" height="52" rx="12" fill="#0b1328"/><text x="624" y="811" fill="#67e8f9" font-family="monospace" font-size="18">backups.latest   3m ago</text>
+  <rect x="604" y="845" width="450" height="52" rx="12" fill="#0b1328"/><text x="624" y="879" fill="#86efac" font-family="monospace" font-size="18">audit.status     verified</text>
+  <rect x="890" y="1020" width="210" height="58" rx="29" fill="url(#accent)"/>
+  <text x="934" y="1058" fill="#fff" font-family="Arial, sans-serif" font-size="21" font-weight="700">COMING SOON</text>
+</svg>
